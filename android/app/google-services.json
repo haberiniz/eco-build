@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "746762950077",
+    "project_id": "eco-build-804e0",
+    "storage_bucket": "eco-build-804e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746762950077:android:752365d31571713794aed4",
+        "android_client_info": {
+          "package_name": "com.example.eco_build"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "746762950077-05vp69rvvuc57hncbuvmhupind666m40.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.eco_build",
+            "certificate_hash": "4331a8f40b6d0269353d6b97eafaa08ea8db5e62"
+          }
+        },
+        {
+          "client_id": "746762950077-3a325b81ar76vn1d5os47535abkks776.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIIKKTOcgGXkubv91D3j5puIynIp1hUv8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "746762950077-3a325b81ar76vn1d5os47535abkks776.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "746762950077-6duk26e40h2oq41mlrbq82p32gppjgss.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecoBuild"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

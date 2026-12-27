@@ -1,0 +1,54 @@
+{
+  "parcelles": {
+    "27": {
+      "id": "27",
+      "surface": 545,
+      "ces": 0.84,
+      "cos": 1.68,
+      "nature_sol": "Schiste",
+      "zone_sismique": "IIa",
+      "orientation_facade": "S",
+      "constructibilite": "Construction Favorable"
+    },
+    "13": {
+      "id": "13",
+      "surface": 604,
+      "ces": 0.84,
+      "cos": 1.68,
+      "nature_sol": "Alluvions",
+      "zone_sismique": "IIa",
+      "orientation_facade": "O",
+      "constructibilite": "Construction Defavorable"
+    }
+  },
+  "recommandations": [
+    {
+      "id": "BIO-01",
+      "categorie": "بيومناخي",
+      "titre": "حماية من السخونة الصيفية",
+      "description": "بسبب اتجاه الواجهة، يُنصح بتركيب مظلات أفقية (casquettes) لتقليل الأشعة المباشرة في الصيف.",
+      "condition": "orientation_sud_ouest"
+    },
+    {
+      "id": "BIO-05",
+      "categorie": "بيومناخي",
+      "titre": "الحفاظ على الغطاء النباتي",
+      "description": "الصورة تظهر وجود أشجار. يُنصح بالحفاظ عليها لتعزيز الظل الطبيعي وتحسين المناخ المحلي.",
+      "condition": "vegetation_presente"
+    },
+    {
+      "id": "GEO-01",
+      "categorie": "جيوتقني",
+      "titre": "دراسة جيوتقنية مطلوبة",
+      "description": "طبيعة التربة هي 'Alluvions' في منطقة زلزالية 'IIa'. يُنصح بإجراء دراسة تربة قبل تحديد نوع الأساسات.",
+      "condition": "sol_alluvions"
+    },
+    {
+      "id": "URB-01",
+      "categorie": "عمراني",
+      "titre": "القيود العمرانية (CES/COS)",
+      "description": "يجب احترام معامل الشغل (CES) ومعامل استغلال الأرض (COS) المحدد في وثائق التعمير.",
+      "condition": "toujours"
+    }
+  ]
+}
